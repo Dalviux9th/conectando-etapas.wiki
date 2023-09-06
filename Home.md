@@ -1,8 +1,6 @@
 **Bienvenidos a la wiki de CONECTANO ETAPAS!**  
 Empecemos este espacio con la documentación básica del proyecto: El punto de partida y los diseños más básicos.
 
-***
-
 
 ## Propuesta inicial
 Somos CONECTANDO ETAPAS, un proyecto institucional (de secundaria) de la ciudad de Tandil (Argentina) con el objetivo de ofrecer a nuestra escuela una nueva imagen en la web y ayudar a impulsar el cambio un paso más cerca de la digitalización de sus sistemas.  
